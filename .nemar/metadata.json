@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Naturalistic fMRI and MEG recordings during viewing of a reality TV show",
-  "description": "A naturalistic neuroimaging dataset in which 30 participants underwent fMRI and a separate group of 30 participants underwent optically pumped magnetometer MEG (OPM-MEG) while watching a 25-minute excerpt of the Chinese reality TV show \"Where Are We Going, Dad?\". After viewing, participants answered comprehension questions and then rested with eyes closed for 15 minutes, which captured spontaneous mental replay of the video. The dataset includes anatomical scans and fMRIPrep-preprocessed fMRI data, and it supports studies of naturalistic story and social processing and of inter-subject correlation.",
-  "methods_description": "fMRI data were acquired on a 3T Siemens Prisma scanner with T1-weighted MP-RAGE anatomical scans and T2-weighted EPI functional scans (TR=2000 ms, 2.5 mm isotropic voxels). MEG data were recorded with a 64-channel OPM-MEG system (Quanmag) at 1000 Hz inside a magnetically shielded cylinder. T1-weighted MRI was acquired for source localization. fMRI data were converted to BIDS with dcm2bids and dcm2niix, defaced with PyDeface, and preprocessed with fMRIPrep.",
+  "description": "A naturalistic neuroimaging dataset in which 30 participants underwent fMRI and a separate group of 30 participants underwent optically pumped magnetometer MEG (OPM-MEG) while watching a 25-minute excerpt of the Chinese reality TV show \"Where Are We Going, Dad?\". After viewing, participants answered comprehension questions and then rested with eyes closed for 15 minutes, which allowed spontaneous mental replay of the video to be recorded. The dataset includes raw data, fMRIPrep-preprocessed fMRI, and anatomical scans for use in naturalistic story and video comprehension research.",
+  "methods_description": "fMRI data were acquired on a 3T Siemens Prisma scanner with T1-weighted MP-RAGE anatomical and T2-weighted EPI functional sequences (TR=2000 ms, 2.5 mm isotropic voxels). MEG data were recorded with a 64-channel OPM-MEG system (Quanmag) at 1000 Hz in a magnetically shielded cylinder. Participants watched the video, completed five multiple-choice comprehension questions, then closed their eyes for 15 minutes. fMRI data were converted to BIDS with dcm2bids and dcm2niix, defaced with PyDeface, and preprocessed with fMRIPrep v20.2.0.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -23,23 +23,27 @@
       "term": "optically pumped magnetometer"
     },
     {
-      "term": "naturalistic stimulus"
+      "term": "naturalistic stimuli"
     },
     {
-      "term": "reality TV show"
+      "term": "video viewing"
     },
     {
-      "term": "inter-subject correlation"
+      "term": "reality TV"
+    },
+    {
+      "term": "language comprehension"
+    },
+    {
+      "term": "resting state"
     },
     {
       "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -89,8 +93,7 @@
     ".json",
     ".md",
     ".mp4",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "4bac31117e4033b6e7ed6923811b3dac2d1034120cb81068fd9f71f01c35d441"
+  "source_hash": "dd414fb618889bc627ca0847f833c82ecab08835f0d533eb38c116fde1ea8a0c"
 }
