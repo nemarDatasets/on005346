@@ -1,3 +1,11 @@
+1.0.6 2026-12-30
+  - Added stimuli/stimuli.tsv and stimuli.json (the task-baba video already in sourcedata/stimuli/; no media added).
+  - README: section 'Stimuli' (video source, timing of the MEG recordings, sub-54 unreadable task-baba FIF, amplitude-scale difference between participant groups).
+  - stimuli.json (rights) and README: the video in sourcedata/ is third-party broadcast content deposited by the
+    authors on OpenNeuro, with no statement of redistribution rights; the dataset licence (CC0) does not cover it.
+  - dataset_description.json: Version 1.0.0 -> 1.0.6. No GeneratedBy entry: one makes bids-validator 3.0.2 apply derivative rules to the raw NIfTI files (SkullStripped required, 179 errors), so this enrichment is recorded here only.
+  - The entries below are the OpenNeuro ds005346 history up to 1.0.5, the source of NEMAR 1.0.0.
+
 1.0.5 2025-12-18
   - - update sub13-20
 1.0.4 2025-08-06
